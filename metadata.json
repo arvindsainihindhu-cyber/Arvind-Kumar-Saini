@@ -1,0 +1,7 @@
+{
+  "name": "Vthori eMitra",
+  "description": "A comprehensive digital service portal for Rajasthan eMitra services, featuring online ordering, document management, a passport photo processor, and administrative analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
